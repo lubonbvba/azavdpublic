@@ -19,10 +19,12 @@ Expand-Archive -LiteralPath $ZIP -Force
 $appxPackagesToDisable = @(
     "Microsoft.549981C3F5F10"
     "Microsoft.BingNews",
+    "Microsoft.BingSearch",
     "Microsoft.BingWeather",
     "Microsoft.GamingApp",
     "Microsoft.Getstarted",
     "Microsoft.MicrosoftSolitaireCollection",
+    "Microsoft.MicrosoftOfficeHub",
     #"Microsoft.OutlookForWindows",
     "Microsoft.People",
     "Microsoft.PowerAutomateDesktop",
@@ -37,6 +39,7 @@ $appxPackagesToDisable = @(
     "Microsoft.XboxGamingOverlay",
     "Microsoft.XboxIdentityProvider",
     "Microsoft.XboxSpeechToTextOverlay",
+    "Microsoft.XboxGameCallableUI",
     "Microsoft.YourPhone",
     "Microsoft.ZuneMusic",
     "Microsoft.ZuneVideo",

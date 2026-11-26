@@ -21,7 +21,7 @@ https://github.com/StefanDingemanse/NMW/edit/main/scripted-actions/windows-scrip
 
 param(
     [Parameter(Mandatory = $false, Position = 1, HelpMessage = "Specify Windows language packs to install")]
-    [ValidateSet("nl", "fr", "de")]
+    [ValidateSet("nl", "fr", "de", "en")]
     [string[]]$languagePacks = @("nl", "fr"),
 
     [Parameter(Mandatory = $false, Position = 2, HelpMessage = "Specify default Windows language for new users")]
